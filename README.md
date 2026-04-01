@@ -19,7 +19,7 @@ Zod is a TypeScript-first schema declaration and validation library. It allows y
 ### Installation
 
 ```bash
-npm install zod
+pnpm i zod
 ```
 
 ### Basic Usage
